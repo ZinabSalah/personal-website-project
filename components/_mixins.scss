@@ -1,0 +1,5 @@
+@mixin twoColumns($colmn-gap: 0, $row-gap: 0) {
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: $colmn-gap;
+  row-gap: $row-gap;
+}
